@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment - MediCare Hospital</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="page-shell">
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">MediCare</a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#doctors">Doctors</a></li>
+      <li><a href="index.html#services">Services</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="signup.html" class="nav-btn">Sign Up</a></li>
+    </ul>
+  </nav>
+
+  <main class="form-page">
+    <div class="split-card">
+
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3" alt="Modern hospital hallway">
+      </div>
+
+      <div class="split-form">
+        <h1>Book Doctor Appointment</h1>
+        <p class="form-subtitle">Please fill out the form below to schedule your visit (demo UI, saved locally in your browser).</p>
+
+        <form id="appointmentForm" novalidate>
+          <div class="form-group">
+            <label for="patientName">Patient Name</label>
+            <input type="text" id="patientName" name="name" placeholder="Enter patient name" required>
+            <span class="field-error" id="patientNameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="patientPhone">Phone Number</label>
+            <input type="tel" id="patientPhone" name="phone" placeholder="Enter phone number" required>
+            <span class="field-error" id="patientPhoneError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="doctorSelect">Select Doctor</label>
+            <select id="doctorSelect" name="doctor" required>
+              <option value="">Choose a doctor</option>
+              <option value="Dr. Rahul (Cardiology)">Dr. Rahul (Cardiology)</option>
+              <option value="Dr. Anjali (Neurology)">Dr. Anjali (Neurology)</option>
+              <option value="Dr. Suresh (Orthopedics)">Dr. Suresh (Orthopedics)</option>
+              <option value="Dr. Priya (Pediatrics)">Dr. Priya (Pediatrics)</option>
+            </select>
+            <span class="field-error" id="doctorSelectError"></span>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="appointmentDate">Preferred Date</label>
+              <input type="date" id="appointmentDate" name="date" required>
+              <span class="field-error" id="appointmentDateError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="appointmentTime">Time (9:00 AM - 4:00 PM)</label>
+              <input type="time" id="appointmentTime" name="time" min="09:00" max="16:00" required>
+              <span class="field-error" id="appointmentTimeError"></span>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="appointmentNotes">Reason / Notes (Optional)</label>
+            <textarea id="appointmentNotes" name="notes" placeholder="Briefly describe your symptoms or visit reason"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Book Appointment</button>
+        </form>
+
+        <div class="booking-confirmation" id="bookingConfirmation" role="status">
+          <h3>Appointment Request Confirmed</h3>
+          <ul class="booking-summary" id="bookingSummary"></ul>
+          <button type="button" class="btn btn-primary btn-sm" id="bookAnotherBtn">Book Another Appointment</button>
+        </div>
+      </div>
+
+    </div>
+
+    <section class="recent-bookings" id="recentBookingsSection" aria-label="Recent demo bookings">
+      <div class="recent-bookings-header">
+        <h2>Your Recent Appointments (Saved Locally)</h2>
+        <button type="button" class="btn btn-sm filter-btn" id="clearBookingsBtn">Clear History</button>
+      </div>
+      <div class="booking-list" id="bookingList"></div>
+    </section>
+  </main>
+
+  <footer class="footer-compact">
+    © 2026 MediCare Hospital. All Rights Reserved.
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>

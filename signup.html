@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - MediCare Hospital</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="page-shell">
+
+  <nav class="navbar">
+    <a href="index.html" class="logo">MediCare</a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="appointment.html">Appointment</a></li>
+      <li><a href="login.html" class="nav-btn">Login</a></li>
+    </ul>
+  </nav>
+
+  <main class="form-page">
+    <div class="split-card auth-card signup-card">
+
+      <div class="split-form">
+        <h1>Create Account</h1>
+        <p class="form-subtitle">Sign up to book appointments quickly (demo UI, stored locally).</p>
+
+        <div class="status-banner" id="signupBanner" role="status"></div>
+
+        <form id="signupForm" novalidate>
+          <div class="form-group">
+            <label for="signupName">Full Name</label>
+            <input type="text" id="signupName" name="name" placeholder="Enter your full name" required>
+            <span class="field-error" id="signupNameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="signupEmail">Email Address</label>
+            <input type="email" id="signupEmail" name="email" placeholder="Enter your email" required>
+            <span class="field-error" id="signupEmailError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="signupPhone">Phone Number</label>
+            <input type="tel" id="signupPhone" name="phone" placeholder="Enter your phone number" required>
+            <span class="field-error" id="signupPhoneError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="signupPassword">Password</label>
+            <div class="password-wrap">
+              <input type="password" id="signupPassword" name="password" placeholder="At least 6 characters" required>
+              <button type="button" class="password-toggle" data-target="signupPassword" aria-label="Show password">Show</button>
+            </div>
+            <span class="field-error" id="signupPasswordError"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Sign Up</button>
+        </form>
+
+        <div class="form-extra">
+          Already have an account? <a href="login.html">Login</a>
+        </div>
+      </div>
+
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3" alt="MediCare Hospital interior">
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer-compact">
+    © 2026 MediCare Hospital. All Rights Reserved.
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>

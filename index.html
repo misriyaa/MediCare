@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCare Hospital</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <a href="#home" class="logo">MediCare</a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#doctors">Doctors</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#book">Appointment</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="signup.html" class="nav-btn">Sign Up</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <div class="hero" id="home">
+      <img src="https://images.pexels.com/photos/18470744/pexels-photo-18470744.jpeg" alt="MediCare Hospital building">
+      <div class="hero-overlay">
+        <div class="hero-text">
+          <h1>Welcome to Our Hospital</h1>
+          <p>We care about your health</p>
+          <div class="hero-actions">
+            <a href="appointment.html" class="btn btn-primary">Book Appointment</a>
+            <a href="#doctors" class="btn btn-outline-light">Our Doctors</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="about" class="section">
+      <div class="about-layout">
+        <div class="about-img">
+          <img src="https://images.pexels.com/photos/263402/pexels-photo-263402.jpeg" alt="MediCare Hospital corridor">
+        </div>
+        <div class="about-content">
+          <h2>About Our Hospital</h2>
+          <p>
+            MediCare Hospital is a modern healthcare center committed to providing
+            high-quality medical services with care and compassion. Our hospital
+            is equipped with advanced technology and experienced doctors to ensure
+            accurate diagnosis, effective treatment, and patient safety. We focus on
+            delivering reliable healthcare solutions for individuals and families
+            with a strong emphasis on trust and excellence.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <strong>24/7</strong>
+              <span>Emergency Support</span>
+            </div>
+            <div class="stat-item">
+              <strong>25+</strong>
+              <span>Specialist Doctors</span>
+            </div>
+            <div class="stat-item">
+              <strong>10k+</strong>
+              <span>Happy Patients</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="doctors" class="section bg-soft">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Our Doctors</h2>
+          <p>Meet our experienced specialists dedicated to compassionate patient care.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter doctors by specialization">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="cardiology">Cardiology</button>
+          <button type="button" class="filter-btn" data-filter="neurology">Neurology</button>
+          <button type="button" class="filter-btn" data-filter="orthopedics">Orthopedics</button>
+          <button type="button" class="filter-btn" data-filter="pediatrics">Pediatrics</button>
+        </div>
+
+        <div class="card-grid">
+          <article class="card doctor-card" data-specialty="cardiology">
+            <div class="card-img-wrap">
+              <img src="images/doctor-rahul.jpg" alt="Dr. Rahul, Cardiologist">
+            </div>
+            <div class="card-content">
+              <span class="card-badge">Cardiology</span>
+              <h3>Dr. Rahul</h3>
+              <p class="card-meta"><strong>Specialization:</strong> Cardiologist</p>
+              <p class="card-meta"><strong>Experience:</strong> 12 Years</p>
+              <div class="card-footer">
+                <a href="appointment.html?doctor=Dr.+Rahul+(Cardiology)" class="btn btn-primary btn-sm btn-block">Book Appointment</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card doctor-card" data-specialty="neurology">
+            <div class="card-img-wrap">
+              <img src="https://images.pexels.com/photos/5215024/pexels-photo-5215024.jpeg" alt="Dr. Anjali, Neurologist">
+            </div>
+            <div class="card-content">
+              <span class="card-badge">Neurology</span>
+              <h3>Dr. Anjali</h3>
+              <p class="card-meta"><strong>Specialization:</strong> Neurologist</p>
+              <p class="card-meta"><strong>Experience:</strong> 10 Years</p>
+              <div class="card-footer">
+                <a href="appointment.html?doctor=Dr.+Anjali+(Neurology)" class="btn btn-primary btn-sm btn-block">Book Appointment</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card doctor-card" data-specialty="orthopedics">
+            <div class="card-img-wrap">
+              <img src="https://images.pexels.com/photos/5452224/pexels-photo-5452224.jpeg" alt="Dr. Suresh, Orthopedic Surgeon">
+            </div>
+            <div class="card-content">
+              <span class="card-badge">Orthopedics</span>
+              <h3>Dr. Suresh</h3>
+              <p class="card-meta"><strong>Specialization:</strong> Orthopedic</p>
+              <p class="card-meta"><strong>Experience:</strong> 15 Years</p>
+              <div class="card-footer">
+                <a href="appointment.html?doctor=Dr.+Suresh+(Orthopedics)" class="btn btn-primary btn-sm btn-block">Book Appointment</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card doctor-card" data-specialty="pediatrics">
+            <div class="card-img-wrap">
+              <img src="images/doctor-priya.jpg" alt="Dr. Priya, Pediatrician">
+            </div>
+            <div class="card-content">
+              <span class="card-badge">Pediatrics</span>
+              <h3>Dr. Priya</h3>
+              <p class="card-meta"><strong>Specialization:</strong> Pediatrician</p>
+              <p class="card-meta"><strong>Experience:</strong> 8 Years</p>
+              <div class="card-footer">
+                <a href="appointment.html?doctor=Dr.+Priya+(Pediatrics)" class="btn btn-primary btn-sm btn-block">Book Appointment</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Our Services</h2>
+          <p>Comprehensive healthcare departments powered by modern diagnostics and trusted care.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card service-card">
+            <div class="card-img-wrap">
+              <img src="images/service-cardiology.jpg" alt="Cardiology consultation and ECG monitoring room">
+            </div>
+            <div class="card-content">
+              <h3>Cardiology</h3>
+              <p>Complete heart care including ECG diagnostics, cardiac consultations, and preventive screenings.</p>
+            </div>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-img-wrap">
+              <img src="https://images.pexels.com/photos/7089390/pexels-photo-7089390.jpeg" alt="MRI scanner in neurology imaging suite">
+            </div>
+            <div class="card-content">
+              <h3>Neurology</h3>
+              <p>Advanced brain and nerve care supported by modern MRI imaging and specialized neurological evaluations.</p>
+            </div>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-img-wrap">
+              <img src="https://images.pexels.com/photos/4506073/pexels-photo-4506073.jpeg" alt="Orthopedic care and physiotherapy session">
+            </div>
+            <div class="card-content">
+              <h3>Orthopedics</h3>
+              <p>Expert bone, joint, and spine treatment paired with personalized physiotherapy and rehabilitation.</p>
+            </div>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-img-wrap">
+              <img src="https://images.pexels.com/photos/5998455/pexels-photo-5998455.jpeg" alt="Pediatrician performing a child health checkup">
+            </div>
+            <div class="card-content">
+              <h3>Pediatrics</h3>
+              <p>Gentle, attentive medical care for infants, children, and adolescents in a welcoming clinic environment.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="book" class="section bg-soft">
+      <div class="appointment-layout">
+        <div class="appointment-img">
+          <img src="https://images.pexels.com/photos/6129507/pexels-photo-6129507.jpeg" alt="Doctors consulting with a patient">
+        </div>
+        <div class="appointment-content">
+          <h2>Book Your Appointment</h2>
+          <p>
+            Schedule your visit with our experienced doctors and get the best medical
+            care in a safe and comfortable environment. Our team is ready to help you
+            24/7 with professional support and modern treatment facilities.
+          </p>
+          <ul class="appointment-hours">
+            <li><strong>OPD Hours:</strong> 9:00 AM – 4:00 PM (Mon – Sat)</li>
+            <li><strong>Emergency:</strong> 24/7 Available</li>
+          </ul>
+          <a href="appointment.html" class="btn btn-primary">Book Appointment</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="section-heading">
+        <h2>Contact Us</h2>
+        <p>Reach out to MediCare Hospital for appointments, inquiries, or emergency support.</p>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-info">
+          <h3>Get in Touch</h3>
+          <div class="contact-item">
+            <span>📍</span>
+            <p><strong>Address:</strong> City Hospital Road, Chennai</p>
+          </div>
+          <div class="contact-item">
+            <span>📞</span>
+            <p><strong>Phone:</strong> 9876543210</p>
+          </div>
+          <div class="contact-item">
+            <span>✉</span>
+            <p><strong>Email:</strong> hospital@gmail.com</p>
+          </div>
+          <div class="contact-item">
+            <span>🚑</span>
+            <p><strong>Emergency:</strong> 24/7 Available</p>
+          </div>
+        </div>
+
+        <div class="contact-map">
+          <iframe
+            title="MediCare Hospital location map in Chennai"
+            src="https://www.google.com/maps?q=chennai&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>MediCare Hospital</h3>
+        <p>
+          Providing trusted healthcare with modern technology and experienced
+          doctors. Your health is our top priority.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#doctors">Doctors</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="appointment.html">Appointment</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p>📍 City Hospital Road, Chennai</p>
+        <p>📞 9876543210</p>
+        <p>✉ hospital@gmail.com</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 MediCare Hospital. All Rights Reserved.
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
